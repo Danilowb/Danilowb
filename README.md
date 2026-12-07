@@ -12,7 +12,7 @@
 
 - 🔍 No escritório contábil, cruzo planilhas, confiro lançamentos e investigo divergências em ponto e folha.
 - 🧮 Gosto de fazer o caminho inverso: partir de um número no painel e conseguir rastreá-lo até o lançamento.
-- 🌱 Estou aprofundando SQL e análise de dados na minha transição para Ciência de Dados.
+- 🌱 Estou aprofundando SQL, análise de dados e fundamentos de redes neurais.
 
 ## Habilidades
 
@@ -22,9 +22,12 @@
 | **Excel** | Organização de bases, fórmulas, controles financeiros e painéis. |
 | **Python** | Automação de rotinas e protótipos com dados. |
 | **SQL** | Consultas e fundamentos de bancos relacionais, em estudo. |
+| **Backend e bancos de dados** | APIs com FastAPI, PostgreSQL e migrações de banco com Alembic. Prática com arquitetura de microsserviços na Lumara. |
+| **IA aplicada** | RAG (geração com recuperação de informações) para usar fontes de apoio nas respostas da IA. Fundamentos de redes neurais estudados durante o projeto. |
 
 ## Projetos em destaque
 
+- **Lumara IA** · Plataforma de estudos em desenvolvimento, com planos personalizados e acompanhamento do progresso. Desenvolvi o backend com FastAPI e PostgreSQL, organizei migrações com Alembic e pratiquei arquitetura de microsserviços e integração de RAG.
 - **[API Cidades Brasil](https://github.com/Danilowb/API-CIDADES-BRASIL)** · Projeto público em Python voltado a dados de municípios brasileiros.
 - **Controle financeiro em Excel** · Demonstração com dados fictícios que separa faturamento de caixa e mostra o que falta receber e pagar.
 - **Auditoria de ponto e folha** · Protótipo que cruza registros de ponto com lançamentos e destaca diferenças de horas e valores.

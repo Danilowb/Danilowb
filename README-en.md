@@ -18,7 +18,7 @@
 
 | Area | What I use it for |
 | :--- | :--- |
-| **Accounting** | Transaction reviews, discrepancy analysis and payroll support. |
+| **Accounting data analysis** | Cross-checking datasets in Excel to validate figures, identify inconsistencies, and build audit reports. |
 | **Excel** | Data preparation, formulas, financial tracking and dashboards. |
 | **Python** | Workflow automation and data prototypes. |
 | **SQL** | Queries and relational database fundamentals, currently learning. |

@@ -12,7 +12,7 @@
 
 - 🔍 At an accounting firm, I reconcile spreadsheets, check records and investigate discrepancies in timesheets and payroll.
 - 🧮 I like being able to trace a dashboard figure back to the original transaction.
-- 🌱 I'm building my SQL and analytics skills as I move into data science.
+- 🌱 I'm deepening my knowledge of SQL, data analysis and neural network fundamentals.
 
 ## Skills
 
@@ -22,9 +22,12 @@
 | **Excel** | Data preparation, formulas, financial tracking and dashboards. |
 | **Python** | Workflow automation and data prototypes. |
 | **SQL** | Queries and relational database fundamentals, currently learning. |
+| **Backend and databases** | APIs with FastAPI, PostgreSQL and database migrations with Alembic. Hands-on experience with microservices through Lumara. |
+| **Applied AI** | Retrieval-augmented generation (RAG) to ground AI responses in reference material. Studied neural network fundamentals during the project. |
 
 ## Selected projects
 
+- **Lumara AI** · A study platform in development, with personalized study plans and progress tracking. I built the backend with FastAPI and PostgreSQL, managed migrations with Alembic, and gained hands-on experience with microservices and RAG integration.
 - **[API Cidades Brasil](https://github.com/Danilowb/API-CIDADES-BRASIL)** · Public Python project focused on data about Brazilian municipalities.
 - **Financial tracking in Excel** · A demo with synthetic data that separates sales from cash receipts and tracks amounts receivable and payable.
 - **Timesheet and payroll audit** · A prototype that compares time records with payroll entries and flags differences in hours and amounts.

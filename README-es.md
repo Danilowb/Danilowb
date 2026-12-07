@@ -2,7 +2,9 @@
 
 # Hola, soy Danilo 👋
 
-> Trabajo en contabilidad desde 2021 y aplico esa experiencia al análisis de datos y a la automatización de tareas.
+> Trabajo con análisis de datos contables, automatización y entrenamiento de redes neuronales en proyectos de visión 3D y educación.
+
+[![DF · Neural Lab: datos, entrenamiento y validación](assets/neural-lab.svg)](https://github.com/Danilowb/Forma-Portfolio)
 
 [Português (Brasil)](README.md) · [English](README-en.md) · **Español**
 
@@ -12,7 +14,7 @@
 
 - 🔍 En un despacho contable, cruzo datos de planillas, reviso registros e investigo diferencias en el control horario y la nómina.
 - 🧮 Me gusta poder rastrear cada cifra de un panel hasta su registro original.
-- 🌱 Estoy profundizando en SQL, análisis de datos y fundamentos de redes neuronales.
+- 🧠 En Forma entreno y evalúo redes neuronales para procesar mallas 3D. En Lumara experimento con modelos para el aprendizaje adaptativo.
 
 ## Habilidades
 
@@ -23,15 +25,18 @@
 | **Python** | Automatización de tareas y prototipos con datos. |
 | **SQL** | Consultas y fundamentos de bases de datos relacionales, en estudio. |
 | **Backend y bases de datos** | APIs con FastAPI, PostgreSQL y migraciones de base de datos con Alembic. Experiencia práctica con microservicios en Lumara. |
-| **IA aplicada** | Generación aumentada por recuperación (RAG) para basar las respuestas de la IA en fuentes de referencia. Estudio de los fundamentos de las redes neuronales durante el proyecto. |
+| **IA aplicada** | RAG para fundamentar respuestas en materiales de referencia e integración de modelos de lenguaje locales con Ollama. |
+| **Redes neuronales** | Preparación de datos, entrenamiento, evaluación en conjuntos separados y comparación de modelos. |
 
 ## Proyectos destacados
 
-- **[Lumara IA](https://github.com/Danilowb/Lumara-Portfolio)** · Plataforma de estudio en desarrollo, con planes personalizados y seguimiento del progreso. Desarrollé el backend con FastAPI y PostgreSQL, gestioné migraciones con Alembic y adquirí experiencia práctica con microservicios e integración de RAG.
-- **[Forma](https://github.com/Danilowb/Forma-Portfolio)** · Demostración en TypeScript para generar relieves sintéticos, analizar mallas 3D y exportar archivos STL.
+- **[Lumara IA](https://github.com/Danilowb/Lumara-Portfolio)** · Plataforma de estudio con planes personalizados y seguimiento del progreso. El proyecto original combina FastAPI, PostgreSQL, Alembic, microservicios y RAG, con experimentos con redes neuronales para el aprendizaje adaptativo. La demo pública muestra el planificador sin IA.
+- **[Forma](https://github.com/Danilowb/Forma-Portfolio)** · Investigación en reconstrucción y refinamiento de mallas 3D. Entrené y evalué redes neuronales para corregir errores de geometría. La demo pública muestra diagnóstico y exportación STL, sin pesos ni datos de investigación.
 - **[API Cidades Brasil](https://github.com/Danilowb/API-CIDADES-BRASIL)** · Proyecto público en Python centrado en datos de municipios brasileños.
 - **Control financiero en Excel** · Demostración con datos ficticios que separa las ventas de los cobros y muestra las cuentas pendientes de cobro y pago.
 - **Auditoría de control horario y nómina** · Prototipo que compara registros de horas con la nómina y señala diferencias de horas e importes.
+- **Athenia** · Prototipo de asistente de escritorio en Python con modelos locales mediante Ollama y lectura de PDF.
+- **RH Pro** · Prototipo en Python para importar registros de jornada, separar horas extra y ausencias y generar informes de control horario.
 
 ## Formación
 

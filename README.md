@@ -18,7 +18,7 @@
 
 | Área | Aplicação |
 | :--- | :--- |
-| **Contabilidade** | Conferência de lançamentos, análise de divergências e apoio a rotinas de folha. |
+| **Análise de dados contábeis** | Cruzamento de bases no Excel para validar valores, identificar inconsistências e montar relatórios de auditoria. |
 | **Excel** | Organização de bases, fórmulas, controles financeiros e painéis. |
 | **Python** | Automação de rotinas e protótipos com dados. |
 | **SQL** | Consultas e fundamentos de bancos relacionais, em estudo. |

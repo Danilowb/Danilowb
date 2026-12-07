@@ -28,6 +28,7 @@
 ## Proyectos destacados
 
 - **Lumara IA** · Plataforma de estudio en desarrollo, con planes personalizados y seguimiento del progreso. Desarrollé el backend con FastAPI y PostgreSQL, gestioné migraciones con Alembic y adquirí experiencia práctica con microservicios e integración de RAG.
+- **[Forma](https://github.com/Danilowb/Forma-Portfolio)** · Demostración en TypeScript para generar relieves sintéticos, analizar mallas 3D y exportar archivos STL.
 - **[API Cidades Brasil](https://github.com/Danilowb/API-CIDADES-BRASIL)** · Proyecto público en Python centrado en datos de municipios brasileños.
 - **Control financiero en Excel** · Demostración con datos ficticios que separa las ventas de los cobros y muestra las cuentas pendientes de cobro y pago.
 - **Auditoría de control horario y nómina** · Prototipo que compara registros de horas con la nómina y señala diferencias de horas e importes.

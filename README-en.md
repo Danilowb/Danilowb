@@ -2,7 +2,9 @@
 
 # Hi, I'm Danilo 👋
 
-> I've worked in accounting since 2021 and apply that experience to data analysis and workflow automation.
+> I work with accounting data analysis, automation, and neural network training in 3D vision and education projects.
+
+[![DF · Neural Lab: data, training, and validation](assets/neural-lab.svg)](https://github.com/Danilowb/Forma-Portfolio)
 
 [Português (Brasil)](README.md) · **English** · [Español](README-es.md)
 
@@ -12,7 +14,7 @@
 
 - 🔍 At an accounting firm, I reconcile spreadsheets, check records and investigate discrepancies in timesheets and payroll.
 - 🧮 I like being able to trace a dashboard figure back to the original transaction.
-- 🌱 I'm deepening my knowledge of SQL, data analysis and neural network fundamentals.
+- 🧠 In Forma, I train and evaluate neural networks for 3D mesh processing. In Lumara, I experiment with models for adaptive learning.
 
 ## Skills
 
@@ -23,15 +25,18 @@
 | **Python** | Workflow automation and data prototypes. |
 | **SQL** | Queries and relational database fundamentals, currently learning. |
 | **Backend and databases** | APIs with FastAPI, PostgreSQL and database migrations with Alembic. Hands-on experience with microservices through Lumara. |
-| **Applied AI** | Retrieval-augmented generation (RAG) to ground AI responses in reference material. Studied neural network fundamentals during the project. |
+| **Applied AI** | Retrieval-augmented generation (RAG) to ground responses in reference material, and local language model integration with Ollama. |
+| **Neural networks** | Data preparation, model training, evaluation on separate datasets, and model comparison. |
 
 ## Selected projects
 
-- **[Lumara AI](https://github.com/Danilowb/Lumara-Portfolio)** · A study platform in development, with personalized study plans and progress tracking. I built the backend with FastAPI and PostgreSQL, managed migrations with Alembic, and gained hands-on experience with microservices and RAG integration.
-- **[Forma](https://github.com/Danilowb/Forma-Portfolio)** · TypeScript demo for generating synthetic relief, analyzing 3D meshes, and exporting STL files.
+- **[Lumara AI](https://github.com/Danilowb/Lumara-Portfolio)** · A study platform with personalized plans and progress tracking. The original uses FastAPI, PostgreSQL, Alembic, microservices, and RAG, with neural network experiments for adaptive learning. The public demo is a study planner without AI.
+- **[Forma](https://github.com/Danilowb/Forma-Portfolio)** · Research on 3D mesh reconstruction and refinement. I trained and evaluated neural networks to correct geometry errors. The public demo shows mesh diagnostics and STL export, without weights or research data.
 - **[API Cidades Brasil](https://github.com/Danilowb/API-CIDADES-BRASIL)** · Public Python project focused on data about Brazilian municipalities.
 - **Financial tracking in Excel** · A demo with synthetic data that separates sales from cash receipts and tracks amounts receivable and payable.
 - **Timesheet and payroll audit** · A prototype that compares time records with payroll entries and flags differences in hours and amounts.
+- **Athenia** · Python desktop assistant prototype with local models via Ollama and PDF reading.
+- **RH Pro** · Python prototype for importing timesheets, separating overtime and absences, and generating time reports.
 
 ## Education
 

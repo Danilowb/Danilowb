@@ -27,7 +27,7 @@
 
 ## Selected projects
 
-- **Lumara AI** · A study platform in development, with personalized study plans and progress tracking. I built the backend with FastAPI and PostgreSQL, managed migrations with Alembic, and gained hands-on experience with microservices and RAG integration.
+- **[Lumara AI](https://github.com/Danilowb/Lumara-Portfolio)** · A study platform in development, with personalized study plans and progress tracking. I built the backend with FastAPI and PostgreSQL, managed migrations with Alembic, and gained hands-on experience with microservices and RAG integration.
 - **[Forma](https://github.com/Danilowb/Forma-Portfolio)** · TypeScript demo for generating synthetic relief, analyzing 3D meshes, and exporting STL files.
 - **[API Cidades Brasil](https://github.com/Danilowb/API-CIDADES-BRASIL)** · Public Python project focused on data about Brazilian municipalities.
 - **Financial tracking in Excel** · A demo with synthetic data that separates sales from cash receipts and tracks amounts receivable and payable.

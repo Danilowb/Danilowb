@@ -18,7 +18,7 @@
 
 | Área | Aplicación |
 | :--- | :--- |
-| **Contabilidad** | Revisión de registros, análisis de diferencias y apoyo en tareas de nómina. |
+| **Análisis de datos contables** | Cruce de bases en Excel para validar importes, identificar inconsistencias y elaborar informes de auditoría. |
 | **Excel** | Preparación de datos, fórmulas, controles financieros y paneles. |
 | **Python** | Automatización de tareas y prototipos con datos. |
 | **SQL** | Consultas y fundamentos de bases de datos relacionales, en estudio. |

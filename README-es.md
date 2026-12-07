@@ -12,7 +12,7 @@
 
 - 🔍 En un despacho contable, cruzo datos de planillas, reviso registros e investigo diferencias en el control horario y la nómina.
 - 🧮 Me gusta poder rastrear cada cifra de un panel hasta su registro original.
-- 🌱 Estoy ampliando mis conocimientos de SQL y análisis de datos en mi transición hacia la ciencia de datos.
+- 🌱 Estoy profundizando en SQL, análisis de datos y fundamentos de redes neuronales.
 
 ## Habilidades
 
@@ -22,9 +22,12 @@
 | **Excel** | Preparación de datos, fórmulas, controles financieros y paneles. |
 | **Python** | Automatización de tareas y prototipos con datos. |
 | **SQL** | Consultas y fundamentos de bases de datos relacionales, en estudio. |
+| **Backend y bases de datos** | APIs con FastAPI, PostgreSQL y migraciones de base de datos con Alembic. Experiencia práctica con microservicios en Lumara. |
+| **IA aplicada** | Generación aumentada por recuperación (RAG) para basar las respuestas de la IA en fuentes de referencia. Estudio de los fundamentos de las redes neuronales durante el proyecto. |
 
 ## Proyectos destacados
 
+- **Lumara IA** · Plataforma de estudio en desarrollo, con planes personalizados y seguimiento del progreso. Desarrollé el backend con FastAPI y PostgreSQL, gestioné migraciones con Alembic y adquirí experiencia práctica con microservicios e integración de RAG.
 - **[API Cidades Brasil](https://github.com/Danilowb/API-CIDADES-BRASIL)** · Proyecto público en Python centrado en datos de municipios brasileños.
 - **Control financiero en Excel** · Demostración con datos ficticios que separa las ventas de los cobros y muestra las cuentas pendientes de cobro y pago.
 - **Auditoría de control horario y nómina** · Prototipo que compara registros de horas con la nómina y señala diferencias de horas e importes.

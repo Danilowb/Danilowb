@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="415" viewBox="0 0 920 415" role="img" aria-labelledby="title desc"><title id="title">Projetos selecionados de Danilo Ferreira</title><desc id="desc">Escala Premium, Lumara IA, Forma e API Cidades Brasil.</desc>
+<rect x="1" y="1" width="918" height="413" rx="24" fill="#0B1322" stroke="#34415A"/>
+<text x="25" y="35" fill="#97F1D7" font-family="ui-monospace,Consolas,monospace" font-size="14">$ ls projetos/ --destaques</text>
+<g transform="translate(24 56)">
+<rect width="428" height="148" rx="15" fill="#151F34" stroke="#364660"/>
+<path d="M1 32V16Q1 1 16 1H118" stroke="#78E8C7" stroke-width="2" fill="none"/>
+<g font-family="ui-monospace,Consolas,monospace" font-size="11"><text x="17" y="24" fill="#78E8C7">01 / ANÁLISE OPERACIONAL</text><text x="410" y="24" fill="#B4C3DD" text-anchor="end">DEMONSTRAÇÃO</text><text x="17" y="130" fill="#78E8C7">EXCEL · DADOS FICTÍCIOS</text></g>
+<g font-family="system-ui,sans-serif"><text x="16" y="56" fill="#F0F5FF" font-size="26" font-weight="750">Escala Premium</text><text x="17" y="83" fill="#CDDAED" font-size="15">Planeja horas e destaca turnos</text><text x="17" y="105" fill="#CDDAED" font-size="15">com cobertura insuficiente.</text></g></g>
+<g transform="translate(468 56)">
+<rect width="428" height="148" rx="15" fill="#151F34" stroke="#364660"/>
+<path d="M1 32V16Q1 1 16 1H118" stroke="#BAA4FF" stroke-width="2" fill="none"/>
+<g font-family="ui-monospace,Consolas,monospace" font-size="11"><text x="17" y="24" fill="#BAA4FF">02 / EDUCAÇÃO &amp; IA</text><text x="410" y="24" fill="#B4C3DD" text-anchor="end">DEMO PÚBLICA</text><text x="17" y="130" fill="#BAA4FF">FASTAPI · POSTGRESQL · RAG*</text></g>
+<g font-family="system-ui,sans-serif"><text x="16" y="56" fill="#F0F5FF" font-size="26" font-weight="750">Lumara IA</text><text x="17" y="83" fill="#CDDAED" font-size="15">Planos de estudo e acompanhamento.</text><text x="17" y="105" fill="#CDDAED" font-size="15">Demo pública do planejador, sem IA.</text></g></g>
+<g transform="translate(24 218)">
+<rect width="428" height="148" rx="15" fill="#151F34" stroke="#364660"/>
+<path d="M1 32V16Q1 1 16 1H118" stroke="#79D4F6" stroke-width="2" fill="none"/>
+<g font-family="ui-monospace,Consolas,monospace" font-size="11"><text x="17" y="24" fill="#79D4F6">03 / VISÃO COMPUTACIONAL</text><text x="410" y="24" fill="#B4C3DD" text-anchor="end">DEMO PÚBLICA</text><text x="17" y="130" fill="#79D4F6">REDES NEURAIS · MALHAS 3D</text></g>
+<g font-family="system-ui,sans-serif"><text x="16" y="56" fill="#F0F5FF" font-size="26" font-weight="750">Forma</text><text x="17" y="83" fill="#CDDAED" font-size="15">Diagnóstico de malhas e exportação STL.</text><text x="17" y="105" fill="#CDDAED" font-size="15">Pesquisa com redes neurais em 3D.</text></g></g>
+<g transform="translate(468 218)">
+<rect width="428" height="148" rx="15" fill="#151F34" stroke="#364660"/>
+<path d="M1 32V16Q1 1 16 1H118" stroke="#F4BC79" stroke-width="2" fill="none"/>
+<g font-family="ui-monospace,Consolas,monospace" font-size="11"><text x="17" y="24" fill="#F4BC79">04 / DADOS PÚBLICOS</text><text x="410" y="24" fill="#B4C3DD" text-anchor="end">CÓDIGO PÚBLICO</text><text x="17" y="130" fill="#F4BC79">PYTHON · DADOS MUNICIPAIS</text></g>
+<g font-family="system-ui,sans-serif"><text x="16" y="56" fill="#F0F5FF" font-size="26" font-weight="750">API Cidades Brasil</text><text x="17" y="83" fill="#CDDAED" font-size="15">Projeto Python sobre dados</text><text x="17" y="105" fill="#CDDAED" font-size="15">de municípios brasileiros.</text></g></g>
+<text x="25" y="393" fill="#B4C3DD" font-family="ui-monospace,Consolas,monospace" font-size="11">* Tecnologias do projeto original da Lumara.</text>
+</svg>

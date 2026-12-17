@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="315" viewBox="0 0 920 315" role="img" aria-labelledby="title desc">
+<title id="title">Danilo Ferreira | Contabilidade, dados e automação</title><desc id="desc">Portfólio de dados com visual de terminal. Excel, Python, SQL em estudo e IA aplicada em projetos próprios.</desc>
+<defs>
+  <linearGradient id="bg" x2="100%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#181230"/><stop offset=".58" stop-color="#0D1627"/><stop offset="1" stop-color="#0B2629"/></linearGradient>
+  <linearGradient id="name"><stop stop-color="#F2ECFF"/><stop offset=".63" stop-color="#C5A8FF"/><stop offset="1" stop-color="#64F0CC"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7294A4" stroke-opacity=".11"/></pattern>
+  <style> .cursor { animation: pulse 2s ease-in-out 2; } @keyframes pulse { 50% { opacity:.24; } } @media (prefers-reduced-motion:reduce) { .cursor { animation:none; } } </style>
+</defs>
+<rect x="1" y="1" width="918" height="313" rx="24" fill="url(#bg)" stroke="#34415A"/>
+<rect x="2" y="2" width="916" height="311" rx="23" fill="url(#grid)"/>
+<path d="M2 50H918" stroke="#384159"/>
+<g><circle cx="29" cy="26" r="4.5" fill="#BF8CFF"/><circle cx="45" cy="26" r="4.5" fill="#F8C47A"/><circle cx="61" cy="26" r="4.5" fill="#68EBC8"/></g>
+<g font-family="ui-monospace, Consolas, monospace" font-size="12">
+<text x="81" y="30" fill="#B6C5DF">danilowb / portfolio</text><text x="886" y="30" fill="#9DEDDC" text-anchor="end">README.md</text>
+<text x="36" y="99" fill="#94EED4" font-size="15">$ whoami<tspan class="cursor" fill="#B797FE"> ▍</tspan></text>
+</g>
+<text x="32" y="158" fill="url(#name)" font-family="system-ui, sans-serif" font-weight="800" font-size="54" letter-spacing="-1.8">Danilo Ferreira</text>
+<text x="36" y="199" fill="#EBF2FD" font-family="system-ui, sans-serif" font-weight="600" font-size="21">Contabilidade, dados e automação</text>
+<text x="36" y="230" fill="#B9C9DC" font-family="system-ui, sans-serif" font-size="16">Da divergência na planilha a uma resposta que dá para conferir.</text>
+<g font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#D6C7FA"><text x="36" y="275">EXCEL  /  PYTHON  /  SQL EM ESTUDO  /  IA APLICADA</text></g>
+<g transform="translate(610 76)">
+<rect x="0" width="274" height="198" rx="14" fill="#0A101E" fill-opacity=".94" stroke="#466275"/>
+<path d="M0 37H274" stroke="#344456"/>
+<g font-family="ui-monospace, Consolas, monospace" font-size="13">
+<text x="15" y="24" fill="#A2BED7">workflow.py</text><text x="258" y="24" fill="#7FE7CB" text-anchor="end">●</text>
+<text x="15" y="71" fill="#D8CAFF">dados = <tspan fill="#A0E7D2">cruzar(bases)</tspan></text>
+<text x="15" y="99" fill="#D8CAFF">diferenças = <tspan fill="#A0E7D2">conferir(dados)</tspan></text>
+<text x="15" y="127" fill="#D8CAFF">relatório = <tspan fill="#A0E7D2">explicar(diferenças)</tspan></text>
+<text x="15" y="165" fill="#A2BED7"># do indicador à origem</text>
+</g></g></svg>
